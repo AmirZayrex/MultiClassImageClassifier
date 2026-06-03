@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+venv/
+env/
+artifacts/
+data/
+Data/
+*.keras
+*.pkl
+temp_image.jpg
+.DS_Store
+.idea/
+.vscode/
+*.zip
